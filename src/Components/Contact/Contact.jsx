@@ -4,6 +4,8 @@ import MyStar from "../MyStar/MyStar";
 export default function Contact() {
   return (
     <>
+     <title> Contact </title>
+
       <div className="vh-100">
         <div className="container">
           <h2 className="text-uppercase fs-1 fw-bold text-center pt-5">

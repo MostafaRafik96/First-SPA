@@ -3,8 +3,10 @@ import MyStar from '../MyStar/MyStar'
 
 export default function About() {
   return (
-    // Added flexbox centering classes to the vh-100 container
-    <div className="body-bg vh-100 d-flex align-items-center justify-content-center">
+    <>
+   <title> About </title>
+
+ <div className="body-bg vh-100 d-flex align-items-center justify-content-center">
       <div className="container">
         <h2 className='text-white fs-1 fw-bold text-center text-uppercase'>
           about component
@@ -18,5 +20,7 @@ export default function About() {
        </div>
       </div>
     </div>
+
+    </>
   )
 }

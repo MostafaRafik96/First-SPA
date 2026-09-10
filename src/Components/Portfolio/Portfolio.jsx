@@ -7,6 +7,8 @@ import cssf from "./Portfolio.module.css"
 
 export default function Portfolio() {
   return (
+    <>
+    <title> Portfolio</title>
     <div className='text-center py-5 bg-white'>
      
      <h2 className='text-black  fs-1 fw-bold'>portfolio component</h2>
@@ -87,5 +89,6 @@ export default function Portfolio() {
 
 </div>
     </div>
+    </>
   )
 }

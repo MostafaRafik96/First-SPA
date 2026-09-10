@@ -5,6 +5,7 @@ import MyStar from '../MyStar/MyStar'
 export default function Home() {
   return (
     <>
+    <title>Home</title>
 <div className='body-bg text-center  vh-100'>
 
 <div className="text-center home d-flex justify-content-center align-items-center text-white">
